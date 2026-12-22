@@ -34,8 +34,6 @@ These are correlations, not causes.
 2. Explore income by region, economic sector and social factors.
 3. Train both models on 70% of the countries and test them on the other 30%.
 
-**Limits:** the results come from one random split without a fixed seed, so exact scores change a little on each run. With 224 rows, cross-validation would give a more reliable estimate.
-
 ## Run it
 
 Open `GDP Analysis.ipynb` in Jupyter. The notebook reads `World.csv`, which isn't included here. It was written in 2021, so newer pandas versions need small changes.
